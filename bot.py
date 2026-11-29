@@ -35,6 +35,7 @@ from creative_library import OFFERS, QUIZZES
 from strategy import choose_offer
 from campaign_gallery import select_campaign, as_post
 from quiz_gallery import select_quiz_campaign
+from series_gallery import select_series_campaign, as_series_post
 
 
 def font(size, bold=True):
@@ -64,6 +65,9 @@ def url_for(day, campaign, destination):
 def compose_post(day, destination):
     # Approved real-image campaigns go out on four sales days each week.
     # A missing image cleanly falls back to the regular generated graphic.
+    series = select_series_campaign(day)
+    if series is not None:
+        return as_series_post(series, day, destination, url_for)
     gallery = select_quiz_campaign(day) or select_campaign(day)
     if gallery is not None:
         return as_post(gallery, day, destination, url_for)
@@ -133,8 +137,10 @@ def render(post, target):
     gallery_rel = post.get("gallery_asset")
     if gallery_rel:
         source = (ROOT / gallery_rel).resolve()
-        campaigns = (ROOT / "assets" / "campaigns").resolve()
-        if source.parent != campaigns or not source.is_file():
+        approved_dirs = {(ROOT / "assets" / "campaigns").resolve(),
+                         (ROOT / "assets" / "series").resolve(),
+                         (ROOT / "assets" / "series" / "extra").resolve()}
+        if source.parent not in approved_dirs or not source.is_file():
             raise ValueError("Campaign image is missing or outside the approved gallery.")
         with Image.open(source) as original:
             fitted = ImageOps.contain(original.convert("RGB"), (1080, 1350),
