@@ -75,10 +75,25 @@ def verify_image(url):
         time.sleep(5)
     raise RuntimeError("Generated image is not publicly accessible on GitHub.")
 
-def build_input(channel, image_url, post):
+def verify_video(url):
+    """Check that Buffer can fetch the video without downloading it locally."""
+    for attempt in range(3):
+        try:
+            with requests.get(url, stream=True, timeout=30) as r:
+                kind = r.headers.get("Content-Type", "").lower()
+                if r.ok and (kind.startswith("video/") or "octet-stream" in kind):
+                    if next(r.iter_content(chunk_size=1024), b""):
+                        return
+        except requests.RequestException:
+            pass
+        time.sleep(3)
+    raise RuntimeError("The selected Reel video is not publicly accessible on GitHub.")
+
+
+def build_input(channel, image_url, post, video_url=None):
     service = channel["service"].lower()
     if service == "instagram":
-        metadata = {"instagram": {"type": "post", "shouldShareToFeed": True}}
+        metadata = {"instagram": {"type": "reel" if video_url else "post", "shouldShareToFeed": True}}
         body = post["instagram_caption"]
     elif service == "tiktok":
         metadata = {"tiktok": {"title": post["headline"][0][:80]}}
@@ -90,6 +105,13 @@ def build_input(channel, image_url, post):
         )
     else:
         raise ValueError("Unexpected channel")
+    media = (
+        {"video": {"url": video_url, "metadata": {"thumbnailOffset": 500}}}
+        if video_url else
+        {"image": {"url": image_url, "metadata": {
+            "altText": "ExamBloom educational practice test promotion for UK parents"
+        }}}
+    )
     return {
         "channelId": channel["id"],
         "mode": "shareNow",
@@ -98,14 +120,7 @@ def build_input(channel, image_url, post):
         "aiAssisted": False,
         "saveToDraft": False,
         "text": body,
-        "assets": [{
-            "image": {
-                "url": image_url,
-                "metadata": {
-                    "altText": "ExamBloom educational practice test promotion for UK parents"
-                }
-            }
-        }],
+        "assets": [media],
         "metadata": metadata,
     }
 
@@ -136,7 +151,17 @@ def run():
     git_save([f"generated/{image_file.name}", f"generated/{post_file.name}"],
              "Create ExamBloom " + current.isoformat() + " campaign")
     image_url = f"https://raw.githubusercontent.com/{repo}/{branch}/generated/{quote(image_file.name)}"
-    verify_image(image_url)
+    video_url = None
+    if post.get("video_asset"):
+        video_path = (ROOT / post["video_asset"]).resolve()
+        approved_video_dirs = {(ROOT / "assets" / "series").resolve(),
+                               (ROOT / "assets" / "series" / "extra").resolve()}
+        if video_path.parent not in approved_video_dirs or video_path.suffix.lower() != ".mp4" or not video_path.is_file():
+            raise RuntimeError("Reel asset is missing or outside the approved series directory.")
+        video_url = f"https://raw.githubusercontent.com/{repo}/{branch}/{quote(str(video_path.relative_to(ROOT)), safe='/')}"
+        verify_video(video_url)
+    else:
+        verify_image(image_url)
 
     history = json.loads(LOG.read_text()) if LOG.exists() else {}
     record = history.setdefault(current.isoformat(), {})
@@ -146,10 +171,12 @@ def run():
         if service not in channels or record.get(service):
             continue
         try:
-            result = gql(POST_MUTATION, {"input": build_input(channels[service], image_url, post)})
+            result = gql(POST_MUTATION, {"input": build_input(channels[service], image_url, post, video_url)})
             payload = result["createPost"]
             if payload["__typename"] != "PostActionSuccess":
                 raise RuntimeError("Buffer rejected the post: " + str(payload.get("message", payload["__typename"]))[:250])
+            if post.get("series_id"):
+                record["series_id"] = post["series_id"]
             record[service] = {
                 "post_id": payload["post"]["id"],
                 "status": payload["post"]["status"],
