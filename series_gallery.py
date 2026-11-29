@@ -4,6 +4,7 @@ Discovers images/videos added to assets/series/extra, in addition to the
 numbered 17-photo + 1-reel manifest. Posts each media item once, using the
 existing once-daily Buffer job; missing media never stops existing posts.
 """
+import datetime as dt
 import json
 import re
 from pathlib import Path
@@ -63,7 +64,11 @@ def _approved_entries(folder):
         raise ValueError("Duplicate campaign IDs")
     return entries
 
+START_DATE = dt.date(2026, 11, 30)
+
 def select_series_campaign(day, root=None, history_file=None):
+    if day < START_DATE:
+        return None
     folder = Path(root) if root is not None else FOLDER
     history_path = Path(history_file) if history_file is not None else HISTORY
     try:

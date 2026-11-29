@@ -1,11 +1,11 @@
 {
   "version": 1,
   "enabled": true,
-  "purpose": "17 family-focused photo posts plus one 10-second video Reel; posted once in sequence when every uploaded asset is available.",
+  "purpose": "Approved ExamBloom daily series: Days 1–30 plus one extra Day 5 family-quiz Reel. Missing assets are skipped until uploaded.",
   "campaigns": [
     {
       "id": "day-01",
-      "file": "day-01.jpg",
+      "file": "day-01-photo.png",
       "category": "membership",
       "headline": [
         "Year 5 maths in 30 seconds",
@@ -17,7 +17,7 @@
     },
     {
       "id": "day-02",
-      "file": "day-02.jpg",
+      "file": "day-02-photo.png",
       "category": "membership",
       "headline": [
         "Spelling and reading practice",
@@ -29,7 +29,7 @@
     },
     {
       "id": "day-03",
-      "file": "day-03.jpg",
+      "file": "day-03-photo.png",
       "category": "quiz",
       "headline": [
         "Try a times tables question",
@@ -41,7 +41,7 @@
     },
     {
       "id": "day-04",
-      "file": "day-04.jpg",
+      "file": "day-04-photo-fixed.png",
       "category": "membership",
       "headline": [
         "Five minutes of focused practice",
@@ -53,7 +53,7 @@
     },
     {
       "id": "day-05",
-      "file": "day-05.jpg",
+      "file": "day-05-photo-fixed.png",
       "category": "membership",
       "headline": [
         "Friday family quiz",
@@ -66,7 +66,7 @@
     {
       "id": "day-05-reel",
       "file": "day-05-family-quiz-reel.mp4",
-      "preview_file": "day-05.jpg",
+      "preview_file": "day-05-photo-fixed.png",
       "category": "membership",
       "headline": [
         "Friday family quiz",
@@ -78,7 +78,7 @@
     },
     {
       "id": "day-06",
-      "file": "day-06.jpg",
+      "file": "day-06-photo.png",
       "category": "membership",
       "headline": [
         "Celebrate learning progress",
@@ -90,7 +90,7 @@
     },
     {
       "id": "day-07",
-      "file": "day-07.jpg",
+      "file": "day-07-photo.png",
       "category": "membership",
       "headline": [
         "Growing confidence in maths",
@@ -102,7 +102,7 @@
     },
     {
       "id": "day-08",
-      "file": "day-08.jpg",
+      "file": "day-08-photo.png",
       "category": "quiz",
       "headline": [
         "Fractions practice",
@@ -114,7 +114,7 @@
     },
     {
       "id": "day-09",
-      "file": "day-09.jpg",
+      "file": "day-09-photo.png",
       "category": "membership",
       "headline": [
         "11+ preparation",
@@ -126,7 +126,7 @@
     },
     {
       "id": "day-10",
-      "file": "day-10.jpg",
+      "file": "day-10-photo.png",
       "category": "quiz",
       "headline": [
         "Their, there or they're?",
@@ -138,7 +138,7 @@
     },
     {
       "id": "day-11",
-      "file": "day-11.jpg",
+      "file": "day-11-photo.png",
       "category": "membership",
       "headline": [
         "Spot your learning gaps",
@@ -150,7 +150,7 @@
     },
     {
       "id": "day-12",
-      "file": "day-12.jpg",
+      "file": "day-12-photo.png",
       "category": "quiz",
       "headline": [
         "Times tables speed test",
@@ -162,7 +162,7 @@
     },
     {
       "id": "day-13",
-      "file": "day-13.jpg",
+      "file": "day-13-photo.png",
       "category": "membership",
       "headline": [
         "A ten-minute Saturday routine",
@@ -174,7 +174,7 @@
     },
     {
       "id": "day-14",
-      "file": "day-14.jpg",
+      "file": "day-14-photo.png",
       "category": "membership",
       "headline": [
         "SATs practice at home",
@@ -186,7 +186,7 @@
     },
     {
       "id": "day-15",
-      "file": "day-15.jpg",
+      "file": "day-15-photo.png",
       "category": "quiz",
       "headline": [
         "Quick reasoning challenge",
@@ -198,7 +198,7 @@
     },
     {
       "id": "day-16",
-      "file": "day-16.jpg",
+      "file": "day-16-photo.png",
       "category": "membership",
       "headline": [
         "Progress isn't perfection",
@@ -210,7 +210,7 @@
     },
     {
       "id": "day-17",
-      "file": "day-17.jpg",
+      "file": "day-17-photo.png",
       "category": "quiz",
       "headline": [
         "Five-minute GCSE warm-up",
@@ -219,6 +219,162 @@
       "detail": "Which of these is a chemical reaction: melting ice or rusting iron?",
       "cta": "Rusting iron is a chemical reaction. Try more GCSE science questions with ExamBloom.",
       "hashtags": "#ExamBloom #GCSEScience #ScienceQuiz #ExamRevision"
+    },
+    {
+      "id": "day-18",
+      "file": "day-18-photo.png",
+      "category": "membership",
+      "headline": [
+        "Why timed practice matters",
+        "Short focused practice"
+      ],
+      "detail": "Timed quizzes can help children become familiar with working at a steady pace.",
+      "cta": "Explore timed practice options on ExamBloom.",
+      "hashtags": "#ExamBloom #TimedPractice #UKParents #HomeworkHelp"
+    },
+    {
+      "id": "day-19",
+      "file": "day-19-photo.png",
+      "category": "quiz",
+      "headline": [
+        "Christmas maths challenge",
+        "Festive family quiz"
+      ],
+      "detail": "Can your family solve a Christmas-themed maths question?",
+      "cta": "Comment your answer and explore more ExamBloom quizzes.",
+      "hashtags": "#ExamBloom #ChristmasMaths #FamilyQuiz #UKParents"
+    },
+    {
+      "id": "day-20",
+      "file": "day-20-photo.png",
+      "category": "membership",
+      "headline": [
+        "Celebrate the small wins",
+        "Every learning step counts"
+      ],
+      "detail": "What's one thing your child has achieved this term?",
+      "cta": "Share their win in the comments and celebrate their effort.",
+      "hashtags": "#ExamBloom #ProudParent #FamilyLearning #UKParents"
+    },
+    {
+      "id": "day-21",
+      "file": "day-21-photo.png",
+      "category": "membership",
+      "headline": [
+        "Free versus family membership",
+        "Choose what suits your family"
+      ],
+      "detail": "Explore the free challenges and compare the family practice options.",
+      "cta": "Start free and see the membership choices on ExamBloom.",
+      "hashtags": "#ExamBloom #LearningAtHome #UKParents #FamilyLearning"
+    },
+    {
+      "id": "day-22",
+      "file": "day-22-photo.png",
+      "category": "quiz",
+      "headline": [
+        "12 Days of Christmas maths",
+        "Think together"
+      ],
+      "detail": "A little festive maths challenge for the family.",
+      "cta": "Share your answer and keep practising with ExamBloom.",
+      "hashtags": "#ExamBloom #ChristmasQuiz #MathsPractice #UKParents"
+    },
+    {
+      "id": "day-23",
+      "file": "day-23-photo.png",
+      "category": "membership",
+      "headline": [
+        "Christmas learning made easy",
+        "Keep brains ticking"
+      ],
+      "detail": "Enjoy festive family time with a quick quiz in between.",
+      "cta": "Five minutes of learning, then back to the celebrations.",
+      "hashtags": "#ExamBloom #ChristmasLearning #FamilyQuiz #UKParents"
+    },
+    {
+      "id": "day-24",
+      "file": "day-24-photo.png",
+      "category": "membership",
+      "headline": [
+        "Thank you for a wonderful term",
+        "Celebrate learning"
+      ],
+      "detail": "Look back at the effort and milestones from this school term.",
+      "cta": "What's your child's learning goal for January?",
+      "hashtags": "#ExamBloom #SchoolTerm #LearningProgress #UKParents"
+    },
+    {
+      "id": "day-25",
+      "file": "day-25-photo.png",
+      "category": "quiz",
+      "headline": [
+        "Christmas Eve family quiz",
+        "Learn and laugh together"
+      ],
+      "detail": "Make tonight's family quiz a new festive tradition.",
+      "cta": "Play together and share the answer in the comments.",
+      "hashtags": "#ExamBloom #ChristmasEve #FamilyQuiz #UKParents"
+    },
+    {
+      "id": "day-26",
+      "file": "day-26-photo.png",
+      "category": "membership",
+      "headline": [
+        "Merry Christmas from ExamBloom",
+        "Enjoy the day together"
+      ],
+      "detail": "Wishing every ExamBloom family a wonderful Christmas.",
+      "cta": "Little steps. Big progress. exambloom.co.uk",
+      "hashtags": "#ExamBloom #MerryChristmas #FamilyLearning #Christmas"
+    },
+    {
+      "id": "day-27",
+      "file": "day-27-photo.png",
+      "category": "quiz",
+      "headline": [
+        "Boxing Day brain teaser",
+        "Can you crack it?"
+      ],
+      "detail": "A short challenge while you're enjoying Boxing Day.",
+      "cta": "Try a family question and comment your answer.",
+      "hashtags": "#ExamBloom #BoxingDay #BrainTeaser #UKParents"
+    },
+    {
+      "id": "day-28",
+      "file": "day-28-photo.png",
+      "category": "membership",
+      "headline": [
+        "A quick check-in before January",
+        "Find the next step"
+      ],
+      "detail": "A ten-minute practice session can help you plan the next learning goal.",
+      "cta": "Explore a quick practice test at ExamBloom.",
+      "hashtags": "#ExamBloom #JanuaryPrep #LearningAtHome #UKParents"
+    },
+    {
+      "id": "day-29",
+      "file": "day-29-photo.png",
+      "category": "membership",
+      "headline": [
+        "Five minutes a day",
+        "Make a habit that sticks"
+      ],
+      "detail": "Pick a small learning goal your child can practise regularly.",
+      "cta": "Try the Daily Brain Sprint and see how consistency feels.",
+      "hashtags": "#ExamBloom #DailyLearning #BrainSprint #FamilyLearning"
+    },
+    {
+      "id": "day-30",
+      "file": "day-30-photo.png",
+      "category": "membership",
+      "headline": [
+        "Start January strong",
+        "Together"
+      ],
+      "detail": "Build your next learning routine one manageable question at a time.",
+      "cta": "Explore free practice with ExamBloom at exambloom.co.uk.",
+      "hashtags": "#ExamBloom #NewYearLearning #FamilyLearning #UKParents"
     }
   ]
 }
