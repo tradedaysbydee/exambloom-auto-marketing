@@ -1,11 +1,43 @@
-# ExamBloom Day 1–17 post uploads
+# ExamBloom automated Day 1–17 and new social content queue
 
-Upload the **17 JPGs** and the **single MP4 Reel** from the pack into this folder using GitHub's **Add file → Upload files**.
+The connected GitHub Actions job retains its existing once-per-day UK posting
+schedule and uses Buffer to send approved photo posts or MP4 videos.
 
-The `manifest.json` file in this same folder registers all eighteen items, including two separate posts for Day 5 (photo and video).
+## Original Day 1–17 content
 
-The bot will activate this sequence **only when all media files exist**. It will send one item per day to the existing Instagram/TikTok Buffer channels, then return to the original posting rotation. Missing media leaves all existing content and scheduling untouched. No duplicate extra daily jobs are needed.
+Upload the **17 prepared JPGs** and the **10-second MP4 video** from the
+ChatGPT Day 1–17 ZIP to this folder, `assets/series/`, using GitHub
+**Add file → Upload files**. Each original filename is listed in
+`manifest.json`. Day 5 includes **one JPG post and one separate Reel**.
 
-Do not overwrite existing `assets/campaigns/` artwork; this is a separate queue. The video is a 10-second 1080×1920 H.264 MP4, already prepared for a vertical Reel.
+The bot chooses the **first available, not-yet-accepted** item in manifest
+order. If an image is absent it is skipped safely. Upload the whole set together
+to preserve intended order.
 
-Posting depends on connected Buffer channels, valid credentials, GitHub Actions remaining enabled, and each platform accepting the post. Check Buffer's Published area for delivery, not just GitHub's successful workflow status.
+## Extra user-submitted photos and Reels
+
+Upload further approved JPG, JPEG, PNG or MP4 files into
+[`extra/`](extra/). The bot automatically detects supported files, posting
+them **after** the original numbered content whenever original files are
+available. Unique descriptive filenames are used to compose simple captions.
+No changes to the manifest or posting code are needed.
+
+Photos are fitted inside a 1080×1350 post without cropping quiz text;
+MP4 files are submitted to Instagram as Reels and to TikTok as videos.
+
+## Safety and publishing confirmation
+
+- A file is **not** published immediately when committed; it is selected at
+  the next regular scheduled opportunity
+- The queue falls back to the existing image/quiz rotation when no new media
+  is present; the scheduled GitHub Actions workflow is unchanged
+- Post acceptance is recorded in `data/buffer_history.json` to avoid repeats
+- Connected Buffer channels and valid publishing permissions are still required
+- A successful workflow or Buffer API acceptance does **not** guarantee a
+  public social post; check the Instagram/TikTok profile and Buffer's sent
+  statuses
+- Keep individual videos under GitHub's 100 MB file limit; vertical 9:16
+  H.264 MP4 is recommended
+
+Do not upload the ZIP archive as one file. Extract it first, then upload the
+individual JPG and MP4 assets into the correct folders.
