@@ -40,6 +40,12 @@ def _approved_entries(folder):
             entries.append(dict(entry, asset_path=asset, folder=folder))
     extra = folder / "extra"
     if extra.exists():
+        try:
+            caption_data = json.loads((extra / "captions.json").read_text(encoding="utf-8"))
+            if not isinstance(caption_data, dict):
+                caption_data = {}
+        except (FileNotFoundError, ValueError, OSError):
+            caption_data = {}
         for asset in sorted(extra.iterdir(), key=lambda p: p.name.lower()):
             if not asset.is_file() or _valid_media(extra, asset.name) is None:
                 continue
@@ -47,14 +53,21 @@ def _approved_entries(folder):
             label = re.sub(r"^\d+\s+", "", label)[:65].strip()
             if not label:
                 label = "Learning together"
+            captions = caption_data.get(asset.name, {})
+            if not isinstance(captions, dict):
+                captions = {}
+            headline = captions.get("headline")
+            if not (isinstance(headline, list) and len(headline) == 2
+                    and all(isinstance(part, str) and part.strip() for part in headline)):
+                headline = ["ExamBloom", label]
             entries.append({
                 "id": "extra-" + asset.name,
                 "file": asset.name,
-                "category": "membership",
-                "headline": ["ExamBloom", label],
-                "detail": "Explore a quick learning challenge for your family with ExamBloom.",
-                "cta": "Try free quizzes and see your child's learning progress at exambloom.co.uk.",
-                "hashtags": "#ExamBloom #FamilyLearning #UKParents #LearningAtHome",
+                "category": captions.get("category", "membership"),
+                "headline": headline,
+                "detail": captions.get("detail", "Explore a quick learning challenge for your family with ExamBloom."),
+                "cta": captions.get("cta", "Try free quizzes and see your child's learning progress at exambloom.co.uk."),
+                "hashtags": captions.get("hashtags", "#ExamBloom #FamilyLearning #UKParents #LearningAtHome"),
                 "asset_path": asset,
                 "folder": extra,
             })
