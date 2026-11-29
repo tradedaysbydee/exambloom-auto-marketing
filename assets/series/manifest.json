@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "enabled": true,
+  "purpose": "17 family-focused photo posts plus one 10-second video Reel; posted once in sequence when every uploaded asset is available.",
+  "campaigns": [
+    {
+      "id": "day-01",
+      "file": "day-01.jpg",
+      "category": "membership",
+      "headline": [
+        "Year 5 maths in 30 seconds",
+        "Make maths practice feel manageable"
+      ],
+      "detail": "Can your Year 5 child answer a quick maths question?",
+      "cta": "Give a short maths challenge a go, then explore age-appropriate quizzes on ExamBloom.",
+      "hashtags": "#ExamBloom #Year5Maths #UKParents #MathsPractice"
+    },
+    {
+      "id": "day-02",
+      "file": "day-02.jpg",
+      "category": "membership",
+      "headline": [
+        "Spelling and reading practice",
+        "Make English practice fun"
+      ],
+      "detail": "How confident is your child with spelling and reading?",
+      "cta": "Save this for homework time and find an age-appropriate English practice activity.",
+      "hashtags": "#ExamBloom #SpellingPractice #EnglishLearning #HomeLearning"
+    },
+    {
+      "id": "day-03",
+      "file": "day-03.jpg",
+      "category": "quiz",
+      "headline": [
+        "Try a times tables question",
+        "7 × 6 = ?"
+      ],
+      "detail": "How quickly can your child work out 7 × 6?",
+      "cta": "Comment the answer before checking with your child. The answer is 42!",
+      "hashtags": "#ExamBloom #TimesTables #PrimaryMaths #MathsQuiz"
+    },
+    {
+      "id": "day-04",
+      "file": "day-04.jpg",
+      "category": "membership",
+      "headline": [
+        "Five minutes of focused practice",
+        "A calmer homework routine"
+      ],
+      "detail": "A little practice can fit into a busy family day.",
+      "cta": "Try today's free Daily Brain Sprint and build a manageable routine.",
+      "hashtags": "#ExamBloom #HomeworkTips #DailyBrainSprint #UKParents"
+    },
+    {
+      "id": "day-05",
+      "file": "day-05.jpg",
+      "category": "membership",
+      "headline": [
+        "Friday family quiz",
+        "A challenge for everyone"
+      ],
+      "detail": "Make an educational quiz a fun part of family time.",
+      "cta": "Try a question together, cheer every effort and discover more at ExamBloom.",
+      "hashtags": "#ExamBloom #FamilyQuiz #FamilyLearning #UKParents"
+    },
+    {
+      "id": "day-05-reel",
+      "file": "day-05-family-quiz-reel.mp4",
+      "preview_file": "day-05.jpg",
+      "category": "membership",
+      "headline": [
+        "Friday family quiz",
+        "A reel to share"
+      ],
+      "detail": "A family takes on an ExamBloom maths question together. Can yours answer it?",
+      "cta": "Try the Daily Brain Sprint with your family today.",
+      "hashtags": "#ExamBloom #FamilyQuiz #FamilyLearning #UKParents"
+    },
+    {
+      "id": "day-06",
+      "file": "day-06.jpg",
+      "category": "membership",
+      "headline": [
+        "Celebrate learning progress",
+        "Notice the small wins"
+      ],
+      "detail": "See how everyday practice can add up over time.",
+      "cta": "Explore progress tracking to support your child's next learning step.",
+      "hashtags": "#ExamBloom #LearningProgress #ParentingUK #HomeLearning"
+    },
+    {
+      "id": "day-07",
+      "file": "day-07.jpg",
+      "category": "membership",
+      "headline": [
+        "Growing confidence in maths",
+        "One question at a time"
+      ],
+      "detail": "Encourage your child to practise, even when maths feels tricky.",
+      "cta": "Try a short maths question today and celebrate the attempt.",
+      "hashtags": "#ExamBloom #MathsConfidence #PrimarySchool #UKParents"
+    },
+    {
+      "id": "day-08",
+      "file": "day-08.jpg",
+      "category": "quiz",
+      "headline": [
+        "Fractions practice",
+        "Make fractions less daunting"
+      ],
+      "detail": "Does your child know how to find a fraction of a number?",
+      "cta": "Try the free fractions practice and build confidence one step at a time.",
+      "hashtags": "#ExamBloom #Fractions #Year5Maths #MathsPractice"
+    },
+    {
+      "id": "day-09",
+      "file": "day-09.jpg",
+      "category": "membership",
+      "headline": [
+        "11+ preparation",
+        "Start with a quick practice test"
+      ],
+      "detail": "Make room for short, regular practice before entrance exams.",
+      "cta": "Explore age-appropriate 11+ practice on ExamBloom.",
+      "hashtags": "#ExamBloom #11Plus #EntranceExamPrep #UKParents"
+    },
+    {
+      "id": "day-10",
+      "file": "day-10.jpg",
+      "category": "quiz",
+      "headline": [
+        "Their, there or they're?",
+        "English quick quiz"
+      ],
+      "detail": "Which one belongs in this sentence? '___ going to the library.'",
+      "cta": "The answer is 'they're'. Share this with a parent who loves word quizzes.",
+      "hashtags": "#ExamBloom #EnglishGrammar #SpellingQuiz #HomeLearning"
+    },
+    {
+      "id": "day-11",
+      "file": "day-11.jpg",
+      "category": "membership",
+      "headline": [
+        "Spot your learning gaps",
+        "Build on what your child knows"
+      ],
+      "detail": "Short practice sessions help identify what to focus on next.",
+      "cta": "Explore ExamBloom's practice questions and progress review.",
+      "hashtags": "#ExamBloom #LearningSupport #StudySkills #UKParents"
+    },
+    {
+      "id": "day-12",
+      "file": "day-12.jpg",
+      "category": "quiz",
+      "headline": [
+        "Times tables speed test",
+        "A quick multiplication challenge"
+      ],
+      "detail": "How many times tables can your child answer in one minute?",
+      "cta": "Set a timer, try a few questions, and see how they do.",
+      "hashtags": "#ExamBloom #TimesTables #MathsChallenge #PrimarySchool"
+    },
+    {
+      "id": "day-13",
+      "file": "day-13.jpg",
+      "category": "membership",
+      "headline": [
+        "A ten-minute Saturday routine",
+        "Small steps count"
+      ],
+      "detail": "Make time for a manageable family learning routine this weekend.",
+      "cta": "Start with one quiz and celebrate the effort, not just the score.",
+      "hashtags": "#ExamBloom #WeekendLearning #FamilyRoutine #UKParents"
+    },
+    {
+      "id": "day-14",
+      "file": "day-14.jpg",
+      "category": "membership",
+      "headline": [
+        "SATs practice at home",
+        "Questions worth talking through"
+      ],
+      "detail": "Preparing for SATs doesn't have to mean marathon revision sessions.",
+      "cta": "Try a short practice test and talk through the answers together.",
+      "hashtags": "#ExamBloom #SATsPreparation #Year6 #UKParents"
+    },
+    {
+      "id": "day-15",
+      "file": "day-15.jpg",
+      "category": "quiz",
+      "headline": [
+        "Quick reasoning challenge",
+        "Find the odd one out"
+      ],
+      "detail": "Give your child a short reasoning warm-up today.",
+      "cta": "Explore more reasoning and problem-solving questions on ExamBloom.",
+      "hashtags": "#ExamBloom #VerbalReasoning #11Plus #BrainChallenge"
+    },
+    {
+      "id": "day-16",
+      "file": "day-16.jpg",
+      "category": "membership",
+      "headline": [
+        "Progress isn't perfection",
+        "Keep learning, one step at a time"
+      ],
+      "detail": "Progress is about consistent effort rather than getting every answer right.",
+      "cta": "Try a short practice challenge together today.",
+      "hashtags": "#ExamBloom #LearningProgress #ParentingUK #LearningAtHome"
+    },
+    {
+      "id": "day-17",
+      "file": "day-17.jpg",
+      "category": "quiz",
+      "headline": [
+        "Five-minute GCSE warm-up",
+        "Science quick question"
+      ],
+      "detail": "Which of these is a chemical reaction: melting ice or rusting iron?",
+      "cta": "Rusting iron is a chemical reaction. Try more GCSE science questions with ExamBloom.",
+      "hashtags": "#ExamBloom #GCSEScience #ScienceQuiz #ExamRevision"
+    }
+  ]
+}
