@@ -34,9 +34,8 @@ class SeriesGalleryTests(unittest.TestCase):
             }))
             second = select_series_campaign(dt.date(2026, 12, 2), folder, history)
             self.assertEqual(second["id"], "reel")
-            p = as_series_post(second, dt.date(2026, 12, 2), SITE, url_for)
-            self.assertEqual(p["series_id"], "reel")
-            self.assertTrue(p["video_asset"].endswith("day-02.mp4"))
+            self.assertEqual(second["file"], "day-02.mp4")
+            self.assertEqual(second["category"], "membership")
 
     def test_additional_files_are_autodiscovered_and_no_repeat(self):
         with tempfile.TemporaryDirectory() as tmp:
