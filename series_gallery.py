@@ -1,66 +1,114 @@
-"""Sequence of user-approved ExamBloom photo posts and video reels.
+"""ExamBloom user-approved campaign media queue.
 
-Existing daily schedule is unchanged; only select from this series when the next
-numbered asset exists. Incomplete uploads cannot cause missing-media posts.
+Discovers images/videos added to assets/series/extra, in addition to the
+numbered 17-photo + 1-reel manifest. Posts each media item once, using the
+existing once-daily Buffer job; missing media never stops existing posts.
 """
-import datetime as dt
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent.resolve()
 FOLDER = ROOT / "assets" / "series"
+EXTRA = FOLDER / "extra"
 HISTORY = ROOT / "data" / "buffer_history.json"
+EXTENSIONS = {".jpg", ".jpeg", ".png", ".mp4"}
+MAX_MEDIA_SIZE = 95 * 1024 * 1024
+
+def _valid_media(folder, filename):
+    if not isinstance(filename, str) or Path(filename).name != filename:
+        return None
+    media = folder / filename
+    if media.suffix.lower() not in EXTENSIONS or not media.is_file():
+        return None
+    if not (5000 <= media.stat().st_size <= MAX_MEDIA_SIZE):
+        return None
+    return media
+
+def _approved_entries(folder):
+    entries = []
+    data = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
+    if data.get("enabled") is True:
+        for entry in data.get("campaigns", []):
+            asset = _valid_media(folder, entry.get("file"))
+            if asset is None:
+                continue
+            cover = entry.get("preview_file")
+            if cover is not None and _valid_media(folder, cover) is None:
+                continue
+            entries.append(dict(entry, asset_path=asset, folder=folder))
+    extra = folder / "extra"
+    if extra.exists():
+        for asset in sorted(extra.iterdir(), key=lambda p: p.name.lower()):
+            if not asset.is_file() or _valid_media(extra, asset.name) is None:
+                continue
+            label = re.sub(r"[_-]+", " ", asset.stem).strip()
+            label = re.sub(r"^\d+\s+", "", label)[:65].strip()
+            if not label:
+                label = "Learning together"
+            entries.append({
+                "id": "extra-" + asset.name,
+                "file": asset.name,
+                "category": "membership",
+                "headline": ["ExamBloom", label],
+                "detail": "Explore a quick learning challenge for your family with ExamBloom.",
+                "cta": "Try free quizzes and see your child's learning progress at exambloom.co.uk.",
+                "hashtags": "#ExamBloom #FamilyLearning #UKParents #LearningAtHome",
+                "asset_path": asset,
+                "folder": extra,
+            })
+    # Identical filenames in the approved directory represent one post.
+    ids = [item["id"] for item in entries]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Duplicate campaign IDs")
+    return entries
 
 def select_series_campaign(day, root=None, history_file=None):
     folder = Path(root) if root is not None else FOLDER
     history_path = Path(history_file) if history_file is not None else HISTORY
     try:
-        config = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
-        entries = config["campaigns"]
-        if not config.get("enabled") or len(entries) < 18:
+        entries = _approved_entries(folder)
+        if not entries:
             return None
-        ids = [item["id"] for item in entries]
-        if len(set(ids)) != len(ids):
-            return None
+        ids = {entry["id"] for entry in entries}
         history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
-        # On the same day always reuse the item already submitted.
-        today_record = history.get(day.isoformat(), {})
-        submitted_today = today_record.get("series_id")
-        if submitted_today in ids:
-            entry = entries[ids.index(submitted_today)]
-        else:
-            accepted = set()
-            for prior_day, record in history.items():
-                if prior_day < day.isoformat() and isinstance(record, dict):
-                    item_id = record.get("series_id")
-                    if item_id in ids and (record.get("instagram") or record.get("tiktok")):
-                        accepted.add(item_id)
-            entry = next((e for e in entries if e["id"] not in accepted), None)
-            if entry is None:
-                return None
-        name = entry["file"]
-        if (not isinstance(name, str) or Path(name).name != name
-                or not name.lower().endswith((".jpg", ".jpeg", ".mp4"))):
+        record_today = history.get(day.isoformat(), {})
+        existing = record_today.get("series_id")
+        if existing in ids:
+            return next(entry for entry in entries if entry["id"] == existing)
+        if record_today.get("instagram") or record_today.get("tiktok"):
+            # Do not switch media on a day when an earlier version already sent.
             return None
-        media = folder / name
-        if not media.is_file() or media.stat().st_size < 5000:
-            return None
-        preview = entry.get("preview_file")
-        if preview:
-            if (not isinstance(preview, str) or Path(preview).name != preview
-                    or not preview.lower().endswith((".jpg", ".jpeg"))
-                    or not (folder / preview).is_file()):
-                return None
-        return dict(entry, asset_path=media, folder=folder)
-    except (FileNotFoundError, ValueError, KeyError, TypeError, IndexError, OSError):
+        sent = set()
+        for prior, record in history.items():
+            if prior < day.isoformat() and isinstance(record, dict):
+                ident = record.get("series_id")
+                if ident in ids and (record.get("instagram") or record.get("tiktok")):
+                    sent.add(ident)
+        return next((entry for entry in entries if entry["id"] not in sent), None)
+    except (FileNotFoundError, ValueError, KeyError, TypeError, OSError):
         return None
 
 def as_series_post(entry, day, destination, url_for):
     from campaign_gallery import as_post
     media_file = entry["asset_path"]
-    preview_name = entry.get("preview_file") or media_file.name
-    for_image = dict(entry, asset_path=entry["folder"] / preview_name)
-    post = as_post(for_image, day, destination, url_for)
+    if media_file.suffix.lower() in {".jpg", ".jpeg", ".png"}:
+        post = as_post(entry, day, destination, url_for)
+    elif entry.get("preview_file"):
+        preview = dict(entry, asset_path=entry["folder"] / entry["preview_file"])
+        post = as_post(preview, day, destination, url_for)
+    else:
+        # A video doesn't need a generated/static preview for Buffer publication.
+        heading = entry["headline"]
+        body = (f"{heading[0]} {heading[1]}\n\n{entry['detail']}\n\n"
+                f"{entry['cta']}\n\n{entry['hashtags']}")
+        post = {
+            "date": day.isoformat(), "category": entry.get("category", "membership"),
+            "headline": heading, "detail": entry["detail"],
+            "helper": "Learning together",
+            "facebook_caption": body, "instagram_caption": body,
+            "site": "https://exambloom.co.uk",
+        }
     post["series_id"] = entry["id"]
     post["creative_id"] = "series-" + entry["id"]
     if media_file.suffix.lower() == ".mp4":
