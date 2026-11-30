@@ -35,7 +35,7 @@ from creative_library import OFFERS, QUIZZES
 from strategy import choose_offer
 from campaign_gallery import select_campaign, as_post
 from quiz_gallery import select_quiz_campaign
-from series_gallery import select_series_campaign, as_series_post
+from series_gallery import select_series_campaign, select_bonus_campaign, as_series_post
 
 
 def font(size, bold=True):
@@ -275,13 +275,22 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--publish", action="store_true")
     parser.add_argument("--preview", action="store_true")
+    parser.add_argument("--bonus", action="store_true", help="Prepare the calendar's second post, when due")
     parser.add_argument("--date", default=None, help="YYYY-MM-DD")
     args = parser.parse_args()
     day = dt.date.fromisoformat(args.date) if args.date else today()
     destination = os.getenv("SALES_DESTINATION_URL", "").strip() or SITE
-    post = compose_post(day, destination)
-    image_path = ROOT / "generated" / (day.isoformat() + ".jpg")
-    caption_path = ROOT / "generated" / (day.isoformat() + ".json")
+    if args.bonus:
+        entry = select_bonus_campaign(day)
+        if entry is None:
+            print("No additional ExamBloom Reel or photo scheduled for", day.isoformat())
+            return
+        post = as_series_post(entry, day, destination, url_for)
+    else:
+        post = compose_post(day, destination)
+    name = day.isoformat() + ("-bonus" if args.bonus else "")
+    image_path = ROOT / "generated" / (name + ".jpg")
+    caption_path = ROOT / "generated" / (name + ".json")
     render(post, image_path)
     caption_path.write_text(json.dumps(post, indent=2) + "\n", encoding="utf-8")
     print("Generated safe preview:", image_path.name, post["category"])

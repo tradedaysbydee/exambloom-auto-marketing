@@ -2,6 +2,7 @@
 Requires owner's Buffer API key and connected channels. Defaults to preview/no posting.
 See https://developers.buffer.com/reference.html for createPost GraphQL schema.
 """
+import argparse
 import datetime as dt
 import json
 import os
@@ -124,10 +125,16 @@ def build_input(channel, image_url, post, video_url=None):
         "metadata": metadata,
     }
 
-def run():
+def run(bonus=False):
     current = today()
-    image_file = ROOT / "generated" / f"{current.isoformat()}.jpg"
-    post_file = ROOT / "generated" / f"{current.isoformat()}.json"
+    if bonus:
+        from series_gallery import select_bonus_campaign
+        if select_bonus_campaign(current) is None:
+            print("No additional ExamBloom post due today.")
+            return
+    basename = current.isoformat() + ("-bonus" if bonus else "")
+    image_file = ROOT / "generated" / f"{basename}.jpg"
+    post_file = ROOT / "generated" / f"{basename}.json"
     if not image_file.exists() or not post_file.exists():
         raise RuntimeError("Run python bot.py --preview first to generate today's post.")
     if os.environ.get("PUBLISH_ENABLED", "false").lower() != "true":
@@ -135,7 +142,7 @@ def run():
         return
 
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
-        expected = expected_cron_for(current, ROOT / "data" / "performance.json")
+        expected = "17 20 * * *" if bonus else expected_cron_for(current, ROOT / "data" / "performance.json")
         triggered = os.environ.get("GITHUB_SCHEDULE", "").strip()
         if triggered != expected:
             print("Experiment: skipping this slot. Today's chosen cron:", expected)
@@ -163,7 +170,8 @@ def run():
     else:
         verify_image(image_url)
 
-    history = json.loads(LOG.read_text()) if LOG.exists() else {}
+    log_file = ROOT / "data" / ("buffer_bonus_history.json" if bonus else "buffer_history.json")
+    history = json.loads(log_file.read_text()) if log_file.exists() else {}
     record = history.setdefault(current.isoformat(), {})
     channels = connected_channels()
     errors = []
@@ -182,9 +190,9 @@ def run():
                 "status": payload["post"]["status"],
                 "requested_at": dt.datetime.now(dt.timezone.utc).isoformat(),
             }
-            LOG.parent.mkdir(parents=True, exist_ok=True)
-            LOG.write_text(json.dumps(history, indent=2, sort_keys=True) + "\n")
-            git_save(["data/buffer_history.json"], "Record ExamBloom Buffer publication")
+            log_file.parent.mkdir(parents=True, exist_ok=True)
+            log_file.write_text(json.dumps(history, indent=2, sort_keys=True) + "\n")
+            git_save([str(log_file.relative_to(ROOT))], "Record ExamBloom Buffer publication")
             print(service, "accepted by Buffer:", payload["post"]["id"], payload["post"]["status"])
         except Exception as exc:
             errors.append(service + ": " + str(exc))
@@ -193,4 +201,7 @@ def run():
     print("Sent content to Buffer. Verify public publication in the Buffer dashboard.")
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--bonus", action="store_true", help="Publish an additional calendar-dated Reel or photo")
+    args = parser.parse_args()
+    run(bonus=args.bonus)

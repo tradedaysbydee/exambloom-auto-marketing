@@ -79,6 +79,37 @@ def _approved_entries(folder):
 
 START_DATE = dt.date(2026, 11, 30)
 
+def _dated_calendar(folder):
+    path = folder / "schedule.json"
+    if not path.is_file():
+        return None
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(doc.get("daily"), dict) or not isinstance(doc.get("bonus"), dict):
+        raise ValueError("Invalid social campaign calendar")
+    return doc
+
+def is_bonus_day(day, root=None):
+    folder = Path(root) if root is not None else FOLDER
+    try:
+        calendar = _dated_calendar(folder)
+        return bool(calendar and calendar["bonus"].get(day.isoformat()))
+    except (FileNotFoundError, ValueError, OSError):
+        return False
+
+def select_bonus_campaign(day, root=None):
+    if day < START_DATE:
+        return None
+    folder = Path(root) if root is not None else FOLDER
+    try:
+        calendar = _dated_calendar(folder)
+        identifier = calendar["bonus"].get(day.isoformat()) if calendar else None
+        if not identifier:
+            return None
+        return next((entry for entry in _approved_entries(folder)
+                     if entry["id"] == identifier), None)
+    except (FileNotFoundError, ValueError, KeyError, OSError):
+        return None
+
 def select_series_campaign(day, root=None, history_file=None):
     if day < START_DATE:
         return None
@@ -91,6 +122,15 @@ def select_series_campaign(day, root=None, history_file=None):
         ids = {entry["id"] for entry in entries}
         history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
         record_today = history.get(day.isoformat(), {})
+        calendar = _dated_calendar(folder)
+        if calendar is not None:
+            identifier = calendar["daily"].get(day.isoformat())
+            if not identifier:
+                return None
+            if (record_today.get("instagram") or record_today.get("tiktok")) and record_today.get("series_id") != identifier:
+                return None
+            return next((entry for entry in entries if entry["id"] == identifier), None)
+        # Backwards-compatible sequential selection for older/temporary galleries.
         existing = record_today.get("series_id")
         if existing in ids:
             return next(entry for entry in entries if entry["id"] == existing)

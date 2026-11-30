@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from creative_library import OFFERS
+from series_gallery import is_bonus_day
 
 SLOTS = [
     ("17 12 * * *", 12),
@@ -67,6 +68,9 @@ def choose_offer(day, baseline, performance_path):
     return candidates[(day.toordinal() // 5) % len(candidates)]
 
 def select_slot(day, performance_path):
+    # On days with a second evening Reel/photo, send the main daily image at 18:17.
+    if is_bonus_day(day):
+        return 18
     report = history(performance_path)
     recommended = report.get("adaptive", {}).get("top_slot")
     # Keep testing 1 in 4 days. Never assume a winning slot without results.

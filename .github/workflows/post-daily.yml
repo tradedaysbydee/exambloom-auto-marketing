@@ -52,3 +52,17 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SALES_DESTINATION_URL: ${{ vars.SALES_DESTINATION_URL }}
         run: python buffer_publish.py
+
+      - name: Prepare an additional weekly Reel or festive family photo when scheduled
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 20 * * *' }}
+        env:
+          SALES_DESTINATION_URL: ${{ vars.SALES_DESTINATION_URL }}
+        run: python bot.py --preview --bonus
+      - name: Publish that additional post through Buffer at 20:17 UK time
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '17 20 * * *' }}
+        env:
+          PUBLISH_ENABLED: 'true'
+          GITHUB_SCHEDULE: ${{ github.event.schedule }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          SALES_DESTINATION_URL: ${{ vars.SALES_DESTINATION_URL }}
+        run: python buffer_publish.py --bonus
