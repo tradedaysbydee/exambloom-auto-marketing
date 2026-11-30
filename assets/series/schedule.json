@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Europe/London",
-  "policy": "Calendar-locked seasonal photos daily; extra reels and festive family photo in second 20:17 UK window",
+  "policy": "Calendar-locked daily photos, four distinct weekly December Reels and one pre-Christmas bonus photo, with separate 20:17 UK window",
   "daily": {
     "2026-11-30": "day-01",
     "2026-12-01": "day-02",
@@ -45,7 +45,6 @@
     "2027-01-08": "extra-photo-11-reading.png"
   },
   "bonus": {
-    "2026-12-05": "day-05-reel",
     "2026-12-08": "extra-week-1-reel.mp4",
     "2026-12-15": "extra-week-2-reel.mp4",
     "2026-12-19": "extra-photo-10-christmas-family.png",

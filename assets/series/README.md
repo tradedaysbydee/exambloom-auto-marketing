@@ -45,15 +45,16 @@ individual JPG and MP4 assets into the correct folders.
 ## Updated fixed publication calendar (30 November 2026)
 
 The approved `schedule.json` explicitly assigns **40 daily photo posts** between
-30 November 2026 and 8 January 2027, and **6 additional evening posts**.
+30 November 2026 and 8 January 2027, and **5 additional evening posts**.
 Day 1–30 run daily from 30 November to 29 December. This keeps the Christmas
 Eve quiz (Day 25) on **24 December**, Merry Christmas (Day 26) on **25 December**,
 and Boxing Day (Day 27) on **26 December**, irrespective of failed/missed posts.
 The 10 non-Christmas family photos continue 30 December–8 January.
 
-The five Reels are dated **5, 8, 15, 22, 29 December 2026**, and the extra
-Christmas family photo is **19 December**. These are second posts at **20:17 UK**,
-without displacing the regular daily images. On those six days the primary
+The four distinct Reels are dated **8, 15, 22, 29 December 2026**, and the extra
+Christmas family photo is **19 December**. The separate Day 5 Reel file is byte-for-byte
+identical to Week 1 and is deliberately not posted twice. These are second posts at **20:17 UK**,
+without displacing the regular daily images. On those five days the primary
 photo posts at **18:17 UK** instead of the adaptive window, to prevent conflict.
 Other daily posts retain the established adaptive 12:17, 18:17 or 20:17 slot.
 

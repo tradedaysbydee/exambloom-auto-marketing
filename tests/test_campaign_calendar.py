@@ -12,7 +12,7 @@ class CalendarDatesTests(unittest.TestCase):
         folder = Path(__file__).resolve().parents[1] / "assets" / "series"
         calendar = json.loads((folder / "schedule.json").read_text(encoding="utf-8"))
         self.assertEqual(len(calendar["daily"]), 40)
-        self.assertEqual(len(calendar["bonus"]), 6)
+        self.assertEqual(len(calendar["bonus"]), 5)
         for date, identifier in calendar["daily"].items():
             entry = select_series_campaign(dt.date.fromisoformat(date), folder, folder / "_missing_history.json")
             self.assertIsNotNone(entry, (date, identifier))
@@ -31,6 +31,7 @@ class CalendarDatesTests(unittest.TestCase):
         self.assertEqual([d for d, name in doc["bonus"].items() if name.startswith("extra-week-")],
                          ["2026-12-08", "2026-12-15", "2026-12-22", "2026-12-29"])
         self.assertEqual(doc["bonus"]["2026-12-19"], "extra-photo-10-christmas-family.png")
+        self.assertNotIn("2026-12-05", doc["bonus"])  # Day 5 Reel is byte-for-byte the same as Week 1 Reel
 
     def test_photo_slot_is_early_on_bonus_days(self):
         with tempfile.TemporaryDirectory() as t:
