@@ -287,5 +287,13 @@
       "requested_at": "2026-11-30T19:27:28.140981+00:00",
       "status": "sending"
     }
+  },
+  "2026-12-01": {
+    "instagram": {
+      "post_id": "6b0f2cf88addc34233628d0e",
+      "requested_at": "2026-12-01T20:24:26.108822+00:00",
+      "status": "error"
+    },
+    "series_id": "day-02"
   }
 }
