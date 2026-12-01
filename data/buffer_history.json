@@ -294,6 +294,11 @@
       "requested_at": "2026-12-01T20:24:26.108822+00:00",
       "status": "error"
     },
-    "series_id": "day-02"
+    "series_id": "day-02",
+    "tiktok": {
+      "post_id": "6b0f2cfc42973abc8b2107b1",
+      "requested_at": "2026-12-01T20:24:38.269004+00:00",
+      "status": "sending"
+    }
   }
 }
