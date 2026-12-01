@@ -14,7 +14,7 @@
         "sample_size": 1
       },
       "gallery-family-learning-at-home": {
-        "median_quality_per_1000": 5.245,
+        "median_quality_per_1000": 4.978,
         "sample_size": 2
       },
       "gallery-family-learning-together": {
@@ -50,7 +50,7 @@
         "sample_size": 1
       },
       "quiz-6": {
-        "median_quality_per_1000": 12.557,
+        "median_quality_per_1000": 12.542,
         "sample_size": 2
       },
       "quiz-7": {
@@ -62,7 +62,7 @@
         "sample_size": 1
       },
       "quiz-9": {
-        "median_quality_per_1000": 16.722,
+        "median_quality_per_1000": 16.667,
         "sample_size": 1
       }
     },
@@ -87,7 +87,7 @@
   },
   "goal": {
     "metric": "summed post exposure events (NOT unique people)",
-    "observed": 5480,
+    "observed": 5595,
     "target": 1000000
   },
   "issues": [],
@@ -95,20 +95,20 @@
     "instagram": {
       "comments": 0,
       "exposure_events": 13,
-      "posts": 23,
+      "posts": 24,
       "reactions": 6,
       "saves": 0,
       "shares": 0,
-      "with_metrics": 23
+      "with_metrics": 24
     },
     "tiktok": {
       "comments": 7,
-      "exposure_events": 5467,
-      "posts": 23,
-      "reactions": 52,
+      "exposure_events": 5582,
+      "posts": 24,
+      "reactions": 53,
       "saves": 0,
       "shares": 2,
-      "with_metrics": 23
+      "with_metrics": 24
     }
   },
   "records": {
@@ -127,7 +127,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-07T01:03:35.352Z",
       "status": "sent"
@@ -147,7 +147,7 @@
         "totalTimeWatched": 21.85,
         "views": 348.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.972Z",
       "platform": "tiktok",
       "sent_at": "2026-11-07T01:05:01.333Z",
       "status": "sent"
@@ -167,7 +167,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-08T20:51:45.764Z",
       "status": "sent"
@@ -187,7 +187,7 @@
         "totalTimeWatched": 10.53,
         "views": 205.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.972Z",
       "platform": "tiktok",
       "sent_at": "2026-11-08T20:53:29.986Z",
       "status": "sent"
@@ -207,7 +207,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-09T13:27:49.576Z",
       "status": "sent"
@@ -227,7 +227,7 @@
         "totalTimeWatched": 30.0,
         "views": 370.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-09T13:29:35.171Z",
       "status": "sent"
@@ -247,7 +247,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-10T19:15:46.699Z",
       "status": "sent"
@@ -267,7 +267,7 @@
         "totalTimeWatched": 8.83,
         "views": 178.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-10T19:17:24.312Z",
       "status": "sent"
@@ -287,7 +287,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-11T21:46:56.255Z",
       "status": "sent"
@@ -307,7 +307,7 @@
         "totalTimeWatched": 38.65,
         "views": 398.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-11T21:48:40.165Z",
       "status": "sent"
@@ -327,7 +327,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-12T13:27:36.381Z",
       "status": "sent"
@@ -347,7 +347,7 @@
         "totalTimeWatched": 19.32,
         "views": 339.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-12T13:29:21.673Z",
       "status": "sent"
@@ -367,7 +367,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-13T19:15:00.233Z",
       "status": "sent"
@@ -387,7 +387,7 @@
         "totalTimeWatched": 7.78,
         "views": 176.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-13T19:16:46.348Z",
       "status": "sent"
@@ -407,7 +407,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-14T20:52:36.911Z",
       "status": "sent"
@@ -427,7 +427,7 @@
         "totalTimeWatched": 56.45,
         "views": 410.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-14T20:54:21.593Z",
       "status": "sent"
@@ -447,7 +447,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-15T13:07:53.918Z",
       "status": "sent"
@@ -467,7 +467,7 @@
         "totalTimeWatched": 18.3,
         "views": 212.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-15T13:09:41.930Z",
       "status": "sent"
@@ -487,7 +487,7 @@
         "shares": 0.0,
         "views": 1.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-16T19:17:30.199Z",
       "status": "sent"
@@ -507,7 +507,7 @@
         "totalTimeWatched": 15.32,
         "views": 262.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-16T19:19:14.853Z",
       "status": "sent"
@@ -527,7 +527,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-17T21:06:35.273Z",
       "status": "sent"
@@ -547,7 +547,7 @@
         "totalTimeWatched": 6.23,
         "views": 156.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-17T21:08:15.082Z",
       "status": "sent"
@@ -567,7 +567,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-18T21:08:02.080Z",
       "status": "sent"
@@ -587,7 +587,7 @@
         "totalTimeWatched": 39.35,
         "views": 316.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-18T21:09:48.984Z",
       "status": "sent"
@@ -607,7 +607,7 @@
         "shares": 0.0,
         "views": 5.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-19T21:05:37.487Z",
       "status": "sent"
@@ -627,7 +627,7 @@
         "totalTimeWatched": 59.6,
         "views": 284.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-19T21:07:10.371Z",
       "status": "sent"
@@ -647,7 +647,7 @@
         "shares": 0.0,
         "views": 2.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-20T21:04:45.334Z",
       "status": "sent"
@@ -667,7 +667,7 @@
         "totalTimeWatched": 37.83,
         "views": 124.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-20T21:05:45.157Z",
       "status": "sent"
@@ -687,7 +687,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.338Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-21T20:55:55.167Z",
       "status": "sent"
@@ -698,16 +698,16 @@
       "day": "2026-11-21",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 13.87,
+        "averageTimeWatched": 10.13,
         "comments": 1.0,
         "engagementRate": 2.49,
         "reach": 321.0,
         "reactions": 6.0,
         "shares": 1.0,
-        "totalTimeWatched": 101.73,
+        "totalTimeWatched": 74.27,
         "views": 321.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-21T20:57:40.252Z",
       "status": "sent"
@@ -727,7 +727,7 @@
         "shares": 0.0,
         "views": 1.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-22T20:57:59.710Z",
       "status": "sent"
@@ -738,16 +738,16 @@
       "day": "2026-11-22",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 1.59,
+        "averageTimeWatched": 1.13,
         "comments": 0.0,
         "engagementRate": 0.0,
         "reach": 102.0,
         "reactions": 0.0,
         "shares": 0.0,
-        "totalTimeWatched": 3.42,
+        "totalTimeWatched": 2.68,
         "views": 102.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-22T20:59:41.283Z",
       "status": "sent"
@@ -767,7 +767,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-23T21:05:06.873Z",
       "status": "sent"
@@ -787,7 +787,7 @@
         "totalTimeWatched": 10.35,
         "views": 221.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-23T21:06:28.874Z",
       "status": "sent"
@@ -807,7 +807,7 @@
         "shares": 0.0,
         "views": 4.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-24T13:31:12.741Z",
       "status": "sent"
@@ -818,16 +818,16 @@
       "day": "2026-11-24",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 4.58,
+        "averageTimeWatched": 4.57,
         "comments": 0.0,
         "engagementRate": 0.6,
         "reach": 166.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 17.93,
+        "totalTimeWatched": 17.95,
         "views": 166.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-24T13:32:35.339Z",
       "status": "sent"
@@ -847,7 +847,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-25T21:13:00.859Z",
       "status": "sent"
@@ -858,16 +858,16 @@
       "day": "2026-11-25",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 4.23,
+        "averageTimeWatched": 4.21,
         "comments": 0.0,
-        "engagementRate": 0.79,
+        "engagementRate": 0.78,
         "reach": 254.0,
         "reactions": 2.0,
         "shares": 0.0,
-        "totalTimeWatched": 28.07,
-        "views": 254.0
+        "totalTimeWatched": 28.13,
+        "views": 255.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-25T21:14:46.757Z",
       "status": "sent"
@@ -887,7 +887,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.054Z",
       "platform": "instagram",
       "sent_at": "2026-11-26T21:07:48.194Z",
       "status": "sent"
@@ -901,13 +901,13 @@
         "averageTimeWatched": 9.02,
         "comments": 0.0,
         "engagementRate": 1.14,
-        "reach": 83.0,
+        "reach": 88.0,
         "reactions": 1.0,
         "shares": 0.0,
         "totalTimeWatched": 18.48,
         "views": 88.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-26T21:09:26.399Z",
       "status": "sent"
@@ -927,7 +927,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.053Z",
       "platform": "instagram",
       "sent_at": "2026-11-27T21:11:42.594Z",
       "status": "sent"
@@ -938,16 +938,16 @@
       "day": "2026-11-27",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 5.63,
+        "averageTimeWatched": 5.11,
         "comments": 0.0,
-        "engagementRate": 0.48,
-        "reach": 27.0,
+        "engagementRate": 0.43,
+        "reach": 111.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 23.27,
-        "views": 208.0
+        "totalTimeWatched": 24.45,
+        "views": 234.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-27T21:13:25.761Z",
       "status": "sent"
@@ -967,7 +967,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.053Z",
       "platform": "instagram",
       "sent_at": "2026-11-28T19:14:31.303Z",
       "status": "sent"
@@ -981,13 +981,13 @@
         "averageTimeWatched": 3.62,
         "comments": 0.0,
         "engagementRate": 1.67,
-        "reach": 0.0,
+        "reach": 149.0,
         "reactions": 5.0,
         "shares": 0.0,
-        "totalTimeWatched": 25.77,
-        "views": 299.0
+        "totalTimeWatched": 25.8,
+        "views": 300.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.419Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-28T19:16:13.843Z",
       "status": "sent"
@@ -1007,7 +1007,7 @@
         "shares": 0.0,
         "views": 0.0
       },
-      "metrics_updated_at": "2026-11-30T00:08:23.337Z",
+      "metrics_updated_at": "2026-11-30T23:08:32.053Z",
       "platform": "instagram",
       "sent_at": "2026-11-29T19:15:31.167Z",
       "status": "sent"
@@ -1018,20 +1018,60 @@
       "day": "2026-11-29",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 1.69,
+        "averageTimeWatched": 1.93,
         "comments": 0.0,
         "engagementRate": 0.0,
         "reach": 0.0,
         "reactions": 0.0,
         "shares": 0.0,
-        "totalTimeWatched": 0.95,
-        "views": 30.0
+        "totalTimeWatched": 3.08,
+        "views": 82.0
       },
-      "metrics_updated_at": "2026-11-30T00:29:44.418Z",
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
       "platform": "tiktok",
       "sent_at": "2026-11-29T19:17:14.945Z",
       "status": "sent"
+    },
+    "6b0dce09c6757e84a1915afc": {
+      "category": "membership",
+      "creative_id": "series-day-01",
+      "day": "2026-11-30",
+      "insights_state": "metrics available",
+      "metrics": {
+        "comments": 0.0,
+        "engagementRate": 0.0,
+        "follows": 0.0,
+        "reach": 0.0,
+        "reactions": 0.0,
+        "saves": 0.0,
+        "shares": 0.0,
+        "views": 0.0
+      },
+      "metrics_updated_at": "2026-11-30T23:08:32.053Z",
+      "platform": "instagram",
+      "sent_at": "2026-11-30T19:27:15.288Z",
+      "status": "sent"
+    },
+    "6b0dce15c6757e84a1915eea": {
+      "category": "membership",
+      "creative_id": "series-day-01",
+      "day": "2026-11-30",
+      "insights_state": "metrics available",
+      "metrics": {
+        "averageTimeWatched": 1.71,
+        "comments": 0.0,
+        "engagementRate": 2.86,
+        "reach": 0.0,
+        "reactions": 1.0,
+        "shares": 0.0,
+        "totalTimeWatched": 1.42,
+        "views": 35.0
+      },
+      "metrics_updated_at": "2026-11-30T23:30:35.971Z",
+      "platform": "tiktok",
+      "sent_at": "2026-11-30T19:29:00.824Z",
+      "status": "sent"
     }
   },
-  "updated_at": "2026-11-30T09:57:17.790559+00:00"
+  "updated_at": "2026-12-01T11:04:39.830673+00:00"
 }
