@@ -1,15 +1,15 @@
 # ExamBloom organic marketing — performance history
 
-Last checked (UTC): 2026-12-05T09:33:33.911902+00:00
+Last checked (UTC): 2026-12-06T09:32:46.344050+00:00
 
 **Goal:** 1,000,000 measured exposure events. This is not a count of unique people, nor a guarantee of reach. Views and impressions can count repeats.
 
 | Platform | Submitted posts | Posts with metrics | Exposure events | Reactions | Comments | Shares |
 |:--|--:|--:|--:|--:|--:|--:|
 | Instagram | 25 | 24 | 13 | 6 | 0 | 0 |
-| Tiktok | 25 | 25 | 5,977 | 54 | 7 | 2 |
+| Tiktok | 25 | 25 | 5,980 | 54 | 7 | 2 |
 
-**Observed exposure events:** 5,990 / 1,000,000 (0.60% of target)
+**Observed exposure events:** 5,993 / 1,000,000 (0.60% of target)
 
 Metrics are refreshed by Buffer roughly once per day. Missing measurements are unknown, not zero. Comparing summed exposure events with unique reach is not valid.
 
