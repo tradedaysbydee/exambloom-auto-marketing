@@ -66,11 +66,11 @@
         "sample_size": 1
       },
       "series-day-01": {
-        "median_quality_per_1000": 5.882,
+        "median_quality_per_1000": 5.78,
         "sample_size": 1
       },
       "series-day-02": {
-        "median_quality_per_1000": 5.988,
+        "median_quality_per_1000": 5.917,
         "sample_size": 1
       }
     },
@@ -95,7 +95,7 @@
   },
   "goal": {
     "metric": "summed post exposure events (NOT unique people)",
-    "observed": 5996,
+    "observed": 6001,
     "target": 1000000
   },
   "issues": [],
@@ -111,7 +111,7 @@
     },
     "tiktok": {
       "comments": 7,
-      "exposure_events": 5983,
+      "exposure_events": 5988,
       "posts": 25,
       "reactions": 54,
       "saves": 0,
@@ -155,7 +155,7 @@
         "totalTimeWatched": 21.85,
         "views": 348.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.555Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.574Z",
       "platform": "tiktok",
       "sent_at": "2026-11-07T01:05:01.333Z",
       "status": "sent"
@@ -195,7 +195,7 @@
         "totalTimeWatched": 10.53,
         "views": 205.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.555Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.500Z",
       "platform": "tiktok",
       "sent_at": "2026-11-08T20:53:29.986Z",
       "status": "sent"
@@ -235,7 +235,7 @@
         "totalTimeWatched": 30.12,
         "views": 374.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.555Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.565Z",
       "platform": "tiktok",
       "sent_at": "2026-11-09T13:29:35.171Z",
       "status": "sent"
@@ -275,7 +275,7 @@
         "totalTimeWatched": 8.83,
         "views": 178.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.555Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.552Z",
       "platform": "tiktok",
       "sent_at": "2026-11-10T19:17:24.312Z",
       "status": "sent"
@@ -315,7 +315,7 @@
         "totalTimeWatched": 38.65,
         "views": 398.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.555Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.570Z",
       "platform": "tiktok",
       "sent_at": "2026-11-11T21:48:40.165Z",
       "status": "sent"
@@ -355,7 +355,7 @@
         "totalTimeWatched": 19.32,
         "views": 339.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.517Z",
       "platform": "tiktok",
       "sent_at": "2026-11-12T13:29:21.673Z",
       "status": "sent"
@@ -395,7 +395,7 @@
         "totalTimeWatched": 7.78,
         "views": 176.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.478Z",
       "platform": "tiktok",
       "sent_at": "2026-11-13T19:16:46.348Z",
       "status": "sent"
@@ -435,7 +435,7 @@
         "totalTimeWatched": 56.82,
         "views": 412.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.555Z",
       "platform": "tiktok",
       "sent_at": "2026-11-14T20:54:21.593Z",
       "status": "sent"
@@ -475,7 +475,7 @@
         "totalTimeWatched": 18.3,
         "views": 212.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.505Z",
       "platform": "tiktok",
       "sent_at": "2026-11-15T13:09:41.930Z",
       "status": "sent"
@@ -515,7 +515,7 @@
         "totalTimeWatched": 15.32,
         "views": 262.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.456Z",
       "platform": "tiktok",
       "sent_at": "2026-11-16T19:19:14.853Z",
       "status": "sent"
@@ -555,7 +555,7 @@
         "totalTimeWatched": 6.23,
         "views": 156.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.510Z",
       "platform": "tiktok",
       "sent_at": "2026-11-17T21:08:15.082Z",
       "status": "sent"
@@ -586,16 +586,16 @@
       "day": "2026-11-18",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 5.28,
+        "averageTimeWatched": 5.26,
         "comments": 1.0,
         "engagementRate": 0.94,
-        "reach": 316.0,
+        "reach": 318.0,
         "reactions": 2.0,
         "shares": 0.0,
-        "totalTimeWatched": 39.35,
+        "totalTimeWatched": 39.38,
         "views": 318.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.598Z",
       "platform": "tiktok",
       "sent_at": "2026-11-18T21:09:48.984Z",
       "status": "sent"
@@ -635,7 +635,7 @@
         "totalTimeWatched": 59.6,
         "views": 284.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.593Z",
       "platform": "tiktok",
       "sent_at": "2026-11-19T21:07:10.371Z",
       "status": "sent"
@@ -675,7 +675,7 @@
         "totalTimeWatched": 37.83,
         "views": 124.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.538Z",
       "platform": "tiktok",
       "sent_at": "2026-11-20T21:05:45.157Z",
       "status": "sent"
@@ -715,7 +715,7 @@
         "totalTimeWatched": 74.27,
         "views": 321.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.472Z",
       "platform": "tiktok",
       "sent_at": "2026-11-21T20:57:40.252Z",
       "status": "sent"
@@ -755,7 +755,7 @@
         "totalTimeWatched": 2.68,
         "views": 102.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.496Z",
       "platform": "tiktok",
       "sent_at": "2026-11-22T20:59:41.283Z",
       "status": "sent"
@@ -795,7 +795,7 @@
         "totalTimeWatched": 7.37,
         "views": 221.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.548Z",
       "platform": "tiktok",
       "sent_at": "2026-11-23T21:06:28.874Z",
       "status": "sent"
@@ -835,7 +835,7 @@
         "totalTimeWatched": 13.48,
         "views": 166.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.423Z",
       "platform": "tiktok",
       "sent_at": "2026-11-24T13:32:35.339Z",
       "status": "sent"
@@ -875,7 +875,7 @@
         "totalTimeWatched": 17.7,
         "views": 255.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.483Z",
       "platform": "tiktok",
       "sent_at": "2026-11-25T21:14:46.757Z",
       "status": "sent"
@@ -915,7 +915,7 @@
         "totalTimeWatched": 12.87,
         "views": 88.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.554Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.419Z",
       "platform": "tiktok",
       "sent_at": "2026-11-26T21:09:26.399Z",
       "status": "sent"
@@ -946,16 +946,16 @@
       "day": "2026-11-27",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 4.9,
+        "averageTimeWatched": 3.49,
         "comments": 0.0,
         "engagementRate": 0.31,
         "reach": 324.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 32.32,
+        "totalTimeWatched": 25.4,
         "views": 324.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.553Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.443Z",
       "platform": "tiktok",
       "sent_at": "2026-11-27T21:13:25.761Z",
       "status": "sent"
@@ -986,16 +986,16 @@
       "day": "2026-11-28",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 3.62,
+        "averageTimeWatched": 4.05,
         "comments": 0.0,
         "engagementRate": 1.66,
-        "reach": 300.0,
+        "reach": 301.0,
         "reactions": 5.0,
         "shares": 0.0,
-        "totalTimeWatched": 25.97,
+        "totalTimeWatched": 30.63,
         "views": 301.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.553Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.531Z",
       "platform": "tiktok",
       "sent_at": "2026-11-28T19:16:13.843Z",
       "status": "sent"
@@ -1026,16 +1026,16 @@
       "day": "2026-11-29",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 1.93,
+        "averageTimeWatched": 1.38,
         "comments": 0.0,
         "engagementRate": 0.0,
         "reach": 82.0,
         "reactions": 0.0,
         "shares": 0.0,
-        "totalTimeWatched": 3.28,
+        "totalTimeWatched": 2.6,
         "views": 82.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.553Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.493Z",
       "platform": "tiktok",
       "sent_at": "2026-11-29T19:17:14.945Z",
       "status": "sent"
@@ -1066,16 +1066,16 @@
       "day": "2026-11-30",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 11.29,
+        "averageTimeWatched": 7.72,
         "comments": 0.0,
-        "engagementRate": 0.59,
+        "engagementRate": 0.58,
         "reach": 170.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 48.52,
-        "views": 170.0
+        "totalTimeWatched": 33.18,
+        "views": 173.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.553Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.542Z",
       "platform": "tiktok",
       "sent_at": "2026-11-30T19:29:00.824Z",
       "status": "sent"
@@ -1094,18 +1094,18 @@
       "metrics": {
         "averageTimeWatched": 3.66,
         "comments": 0.0,
-        "engagementRate": 0.6,
+        "engagementRate": 0.59,
         "reach": 166.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 13.85,
-        "views": 167.0
+        "totalTimeWatched": 13.98,
+        "views": 169.0
       },
-      "metrics_updated_at": "2026-12-06T17:36:43.553Z",
+      "metrics_updated_at": "2026-12-08T20:43:03.447Z",
       "platform": "tiktok",
       "sent_at": "2026-12-01T20:26:10.855Z",
       "status": "sent"
     }
   },
-  "updated_at": "2026-12-07T09:56:29.703958+00:00"
+  "updated_at": "2026-12-08T20:51:30.677313+00:00"
 }
