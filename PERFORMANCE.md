@@ -1,6 +1,6 @@
 # ExamBloom organic marketing — performance history
 
-Last checked (UTC): 2026-12-18T15:19:40.591745+00:00
+Last checked (UTC): 2026-12-19T14:37:52.169869+00:00
 
 **Goal:** 1,000,000 measured exposure events. This is not a count of unique people, nor a guarantee of reach. Views and impressions can count repeats.
 
