@@ -70,7 +70,7 @@
         "sample_size": 1
       },
       "series-day-02": {
-        "median_quality_per_1000": 5.917,
+        "median_quality_per_1000": 5.882,
         "sample_size": 1
       }
     },
@@ -95,7 +95,7 @@
   },
   "goal": {
     "metric": "summed post exposure events (NOT unique people)",
-    "observed": 6013,
+    "observed": 6014,
     "target": 1000000
   },
   "issues": [],
@@ -111,7 +111,7 @@
     },
     "tiktok": {
       "comments": 7,
-      "exposure_events": 6000,
+      "exposure_events": 6001,
       "posts": 25,
       "reactions": 54,
       "saves": 0,
@@ -1035,7 +1035,7 @@
         "totalTimeWatched": 2.6,
         "views": 82.0
       },
-      "metrics_updated_at": "2026-12-28T22:24:06.778Z",
+      "metrics_updated_at": "2026-12-29T18:00:48.857Z",
       "platform": "tiktok",
       "sent_at": "2026-11-29T19:17:14.945Z",
       "status": "sent"
@@ -1075,7 +1075,7 @@
         "totalTimeWatched": 33.2,
         "views": 175.0
       },
-      "metrics_updated_at": "2026-12-28T22:24:06.697Z",
+      "metrics_updated_at": "2026-12-29T18:00:48.857Z",
       "platform": "tiktok",
       "sent_at": "2026-11-30T19:29:00.824Z",
       "status": "sent"
@@ -1099,13 +1099,13 @@
         "reactions": 1.0,
         "shares": 0.0,
         "totalTimeWatched": 9.93,
-        "views": 169.0
+        "views": 170.0
       },
-      "metrics_updated_at": "2026-12-28T22:24:06.728Z",
+      "metrics_updated_at": "2026-12-29T18:00:48.857Z",
       "platform": "tiktok",
       "sent_at": "2026-12-01T20:26:10.855Z",
       "status": "sent"
     }
   },
-  "updated_at": "2026-12-29T16:46:52.131632+00:00"
+  "updated_at": "2026-12-30T16:30:18.169543+00:00"
 }
