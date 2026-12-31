@@ -1075,7 +1075,7 @@
         "totalTimeWatched": 33.2,
         "views": 175.0
       },
-      "metrics_updated_at": "2026-12-29T18:00:48.857Z",
+      "metrics_updated_at": "2026-12-30T17:02:01.602Z",
       "platform": "tiktok",
       "sent_at": "2026-11-30T19:29:00.824Z",
       "status": "sent"
@@ -1092,20 +1092,20 @@
       "day": "2026-12-01",
       "insights_state": "metrics available",
       "metrics": {
-        "averageTimeWatched": 2.51,
+        "averageTimeWatched": 2.52,
         "comments": 0.0,
         "engagementRate": 0.59,
-        "reach": 167.0,
+        "reach": 170.0,
         "reactions": 1.0,
         "shares": 0.0,
-        "totalTimeWatched": 9.93,
+        "totalTimeWatched": 10.07,
         "views": 170.0
       },
-      "metrics_updated_at": "2026-12-29T18:00:48.857Z",
+      "metrics_updated_at": "2026-12-31T16:12:33.777Z",
       "platform": "tiktok",
       "sent_at": "2026-12-01T20:26:10.855Z",
       "status": "sent"
     }
   },
-  "updated_at": "2026-12-30T16:30:18.169543+00:00"
+  "updated_at": "2026-12-31T16:45:22.665083+00:00"
 }
